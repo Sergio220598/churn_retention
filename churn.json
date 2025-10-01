@@ -1,0 +1,402 @@
+[
+    {
+        "name":"Pedro Ramos",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":142.39,
+        "tenure":67,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ricardo Soto",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":90.05,
+        "tenure":65,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Mar\u00eda P\u00e9rez",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":125.16,
+        "tenure":35,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Carlos L\u00f3pez",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":27.75,
+        "tenure":31,
+        "churn_risk":"alto",
+        "reason_for_leaving":"mal servicio"
+    },
+    {
+        "name":"Elena Ch\u00e1vez",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":42.31,
+        "tenure":34,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Elena Ch\u00e1vez",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":78.16,
+        "tenure":37,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Gabriela D\u00edaz",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":118.03,
+        "tenure":71,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Luc\u00eda Fern\u00e1ndez",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":31.56,
+        "tenure":5,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Gabriela D\u00edaz",
+        "product":"Tarjeta Premium",
+        "monthly_charges":21.47,
+        "tenure":59,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Luis Garc\u00eda",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":28.56,
+        "tenure":47,
+        "churn_risk":"alto",
+        "reason_for_leaving":"mal servicio"
+    },
+    {
+        "name":"Luc\u00eda Fern\u00e1ndez",
+        "product":"Tarjeta Premium",
+        "monthly_charges":80.97,
+        "tenure":56,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ricardo Soto",
+        "product":"Tarjeta Premium",
+        "monthly_charges":110.79,
+        "tenure":41,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Luis Garc\u00eda",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":115.98,
+        "tenure":38,
+        "churn_risk":"alto",
+        "reason_for_leaving":"mal servicio"
+    },
+    {
+        "name":"Luis Garc\u00eda",
+        "product":"Tarjeta Premium",
+        "monthly_charges":33.89,
+        "tenure":36,
+        "churn_risk":"alto",
+        "reason_for_leaving":"precio alto"
+    },
+    {
+        "name":"Luis Garc\u00eda",
+        "product":"Tarjeta Premium",
+        "monthly_charges":131.29,
+        "tenure":22,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ana Torres",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":115.74,
+        "tenure":53,
+        "churn_risk":"alto",
+        "reason_for_leaving":"cambio de banco"
+    },
+    {
+        "name":"Ricardo Soto",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":65.2,
+        "tenure":16,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ricardo Soto",
+        "product":"Tarjeta Premium",
+        "monthly_charges":71.25,
+        "tenure":60,
+        "churn_risk":"alto",
+        "reason_for_leaving":"poco uso"
+    },
+    {
+        "name":"Gabriela D\u00edaz",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":106.9,
+        "tenure":11,
+        "churn_risk":"alto",
+        "reason_for_leaving":"cambio de banco"
+    },
+    {
+        "name":"Carlos L\u00f3pez",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":55.83,
+        "tenure":24,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ana Torres",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":144.91,
+        "tenure":32,
+        "churn_risk":"alto",
+        "reason_for_leaving":"precio alto"
+    },
+    {
+        "name":"Luis Garc\u00eda",
+        "product":"Tarjeta Premium",
+        "monthly_charges":149.23,
+        "tenure":50,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Jorge Castillo",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":108.96,
+        "tenure":60,
+        "churn_risk":"alto",
+        "reason_for_leaving":"poco uso"
+    },
+    {
+        "name":"Carlos L\u00f3pez",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":65.34,
+        "tenure":30,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Luc\u00eda Fern\u00e1ndez",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":22.25,
+        "tenure":25,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Mar\u00eda P\u00e9rez",
+        "product":"Tarjeta Premium",
+        "monthly_charges":79.05,
+        "tenure":50,
+        "churn_risk":"alto",
+        "reason_for_leaving":"precio alto"
+    },
+    {
+        "name":"Gabriela D\u00edaz",
+        "product":"Tarjeta Premium",
+        "monthly_charges":143.59,
+        "tenure":5,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Mar\u00eda P\u00e9rez",
+        "product":"Tarjeta Premium",
+        "monthly_charges":68.25,
+        "tenure":37,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Luc\u00eda Fern\u00e1ndez",
+        "product":"Tarjeta Premium",
+        "monthly_charges":35.75,
+        "tenure":67,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ricardo Soto",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":118.73,
+        "tenure":9,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ana Torres",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":81.16,
+        "tenure":52,
+        "churn_risk":"alto",
+        "reason_for_leaving":"mal servicio"
+    },
+    {
+        "name":"Ana Torres",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":89.88,
+        "tenure":2,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Pedro Ramos",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":147.26,
+        "tenure":27,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ana Torres",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":38.97,
+        "tenure":7,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Ana Torres",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":138.36,
+        "tenure":52,
+        "churn_risk":"alto",
+        "reason_for_leaving":"falta de beneficios"
+    },
+    {
+        "name":"Mar\u00eda P\u00e9rez",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":142.97,
+        "tenure":26,
+        "churn_risk":"alto",
+        "reason_for_leaving":"poco uso"
+    },
+    {
+        "name":"Pedro Ramos",
+        "product":"Tarjeta Premium",
+        "monthly_charges":45.14,
+        "tenure":8,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Pedro Ramos",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":120.92,
+        "tenure":72,
+        "churn_risk":"alto",
+        "reason_for_leaving":"precio alto"
+    },
+    {
+        "name":"Luis Garc\u00eda",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":138.31,
+        "tenure":59,
+        "churn_risk":"alto",
+        "reason_for_leaving":"precio alto"
+    },
+    {
+        "name":"Carlos L\u00f3pez",
+        "product":"Tarjeta Cl\u00e1sica",
+        "monthly_charges":123.31,
+        "tenure":60,
+        "churn_risk":"alto",
+        "reason_for_leaving":"mal servicio"
+    },
+    {
+        "name":"Luc\u00eda Fern\u00e1ndez",
+        "product":"Tarjeta Premium",
+        "monthly_charges":116.78,
+        "tenure":69,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Gabriela D\u00edaz",
+        "product":"Tarjeta Premium",
+        "monthly_charges":73.46,
+        "tenure":22,
+        "churn_risk":"alto",
+        "reason_for_leaving":"precio alto"
+    },
+    {
+        "name":"Elena Ch\u00e1vez",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":104.68,
+        "tenure":43,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Luc\u00eda Fern\u00e1ndez",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":113.37,
+        "tenure":56,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Mar\u00eda P\u00e9rez",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":81.1,
+        "tenure":52,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Carlos L\u00f3pez",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":84.35,
+        "tenure":31,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Mar\u00eda P\u00e9rez",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":122.9,
+        "tenure":10,
+        "churn_risk":"bajo",
+        "reason_for_leaving":null
+    },
+    {
+        "name":"Pedro Ramos",
+        "product":"Pr\u00e9stamo Personal",
+        "monthly_charges":139.85,
+        "tenure":72,
+        "churn_risk":"alto",
+        "reason_for_leaving":"cambio de banco"
+    },
+    {
+        "name":"Elena Ch\u00e1vez",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":112.69,
+        "tenure":65,
+        "churn_risk":"alto",
+        "reason_for_leaving":"precio alto"
+    },
+    {
+        "name":"Jorge Castillo",
+        "product":"Cuenta de Ahorros",
+        "monthly_charges":96.41,
+        "tenure":58,
+        "churn_risk":"medio",
+        "reason_for_leaving":null
+    }
+]

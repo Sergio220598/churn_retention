@@ -1,0 +1,51 @@
+name,product,monthly_charges,tenure,churn_risk,reason_for_leaving
+Pedro Ramos,Tarjeta Clásica,142.39,67,medio,
+Ricardo Soto,Tarjeta Clásica,90.05,65,bajo,
+María Pérez,Tarjeta Clásica,125.16,35,medio,
+Carlos López,Cuenta de Ahorros,27.75,31,alto,mal servicio
+Elena Chávez,Préstamo Personal,42.31,34,medio,
+Elena Chávez,Tarjeta Clásica,78.16,37,medio,
+Gabriela Díaz,Tarjeta Clásica,118.03,71,bajo,
+Lucía Fernández,Tarjeta Clásica,31.56,5,medio,
+Gabriela Díaz,Tarjeta Premium,21.47,59,medio,
+Luis García,Préstamo Personal,28.56,47,alto,mal servicio
+Lucía Fernández,Tarjeta Premium,80.97,56,bajo,
+Ricardo Soto,Tarjeta Premium,110.79,41,medio,
+Luis García,Tarjeta Clásica,115.98,38,alto,mal servicio
+Luis García,Tarjeta Premium,33.89,36,alto,precio alto
+Luis García,Tarjeta Premium,131.29,22,medio,
+Ana Torres,Cuenta de Ahorros,115.74,53,alto,cambio de banco
+Ricardo Soto,Tarjeta Clásica,65.2,16,bajo,
+Ricardo Soto,Tarjeta Premium,71.25,60,alto,poco uso
+Gabriela Díaz,Tarjeta Clásica,106.9,11,alto,cambio de banco
+Carlos López,Tarjeta Clásica,55.83,24,bajo,
+Ana Torres,Tarjeta Clásica,144.91,32,alto,precio alto
+Luis García,Tarjeta Premium,149.23,50,medio,
+Jorge Castillo,Préstamo Personal,108.96,60,alto,poco uso
+Carlos López,Préstamo Personal,65.34,30,medio,
+Lucía Fernández,Préstamo Personal,22.25,25,medio,
+María Pérez,Tarjeta Premium,79.05,50,alto,precio alto
+Gabriela Díaz,Tarjeta Premium,143.59,5,bajo,
+María Pérez,Tarjeta Premium,68.25,37,bajo,
+Lucía Fernández,Tarjeta Premium,35.75,67,medio,
+Ricardo Soto,Cuenta de Ahorros,118.73,9,medio,
+Ana Torres,Préstamo Personal,81.16,52,alto,mal servicio
+Ana Torres,Tarjeta Clásica,89.88,2,medio,
+Pedro Ramos,Préstamo Personal,147.26,27,bajo,
+Ana Torres,Cuenta de Ahorros,38.97,7,medio,
+Ana Torres,Tarjeta Clásica,138.36,52,alto,falta de beneficios
+María Pérez,Tarjeta Clásica,142.97,26,alto,poco uso
+Pedro Ramos,Tarjeta Premium,45.14,8,medio,
+Pedro Ramos,Préstamo Personal,120.92,72,alto,precio alto
+Luis García,Cuenta de Ahorros,138.31,59,alto,precio alto
+Carlos López,Tarjeta Clásica,123.31,60,alto,mal servicio
+Lucía Fernández,Tarjeta Premium,116.78,69,medio,
+Gabriela Díaz,Tarjeta Premium,73.46,22,alto,precio alto
+Elena Chávez,Cuenta de Ahorros,104.68,43,bajo,
+Lucía Fernández,Cuenta de Ahorros,113.37,56,bajo,
+María Pérez,Préstamo Personal,81.1,52,medio,
+Carlos López,Cuenta de Ahorros,84.35,31,medio,
+María Pérez,Cuenta de Ahorros,122.9,10,bajo,
+Pedro Ramos,Préstamo Personal,139.85,72,alto,cambio de banco
+Elena Chávez,Cuenta de Ahorros,112.69,65,alto,precio alto
+Jorge Castillo,Cuenta de Ahorros,96.41,58,medio,
